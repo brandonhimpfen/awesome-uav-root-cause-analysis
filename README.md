@@ -45,6 +45,7 @@ UAV Root Cause Analysis (RCA) is essential for identifying and addressing failur
 - [UAV Failure Reporting Template (Example)](https://uavcoach.com/drone-crash-report-template/) — Community template for UAV incident reporting.
 - [Basic Root Cause Analysis Template (ASQ)](https://asq.org/quality-resources/root-cause-analysis) — General template adaptable for UAV scenarios.
 - [Aerospace RCA Checklist Example](https://www.aviationpros.com/aircraft/maintenance-providers/maintenance-training/article/12153482/root-cause-analysis-for-aircraft-maintenance) — Adaptable checklist format.
+- [DJI Intelligent Flight Battery Charging Fault Decision Tree](https://reboot-hub.com/blogs/support-learning/dji-battery-not-charging-diagnosis) — Evidence-bounded checklist for separating charger, hub, battery, temperature, contact, and protection-state causes without unsafe pack intervention.
 
 ## Case Studies
 
