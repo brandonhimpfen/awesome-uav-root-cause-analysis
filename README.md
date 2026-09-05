@@ -1,4 +1,4 @@
-# Awesome UAV Root Cause Analysis [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome UAV Root Cause Analysis [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -58,10 +58,10 @@ UAV Root Cause Analysis (RCA) is essential for identifying and addressing failur
 
 ## Related Awesome Lists
 
-- **[Awesome UAV Flight Test Planning](https://github.com/awesomelistsio/awesome-uav-flight-test-planning)**
-- **[Awesome Drone Engineers](https://github.com/awesomelistsio/awesome-drone-engineers)**
-- **[Awesome Aerospace Engineering](https://github.com/awesomelistsio/awesome-aerospace-engineering)**
-- **[Awesome Robotics](https://github.com/awesomelistsio/awesome-robotics)**
+- **[Awesome UAV Flight Test Planning](https://github.com/brandonhimpfen/awesome-uav-flight-test-planning)**
+- **[Awesome Drone Engineers](https://github.com/brandonhimpfen/awesome-drone-engineers)**
+- **[Awesome Aerospace Engineering](https://github.com/brandonhimpfen/awesome-aerospace-engineering)**
+- **[Awesome Robotics](https://github.com/brandonhimpfen/awesome-robotics)**
   
 ## Contribute
 
